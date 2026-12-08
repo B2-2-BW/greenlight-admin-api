@@ -1,6 +1,6 @@
 plugins {
     id 'java'
-    id 'org.springframework.boot' version '4.1.1'
+    id 'org.springframework.boot' version '4.2.0'
     id 'io.spring.dependency-management' version '1.1.7'
 }
 
@@ -34,13 +34,13 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-mail'
 
     implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:4.1.0'
-    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.1.1'
-    implementation 'org.postgresql:postgresql:42.7.13'
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1'
+    implementation 'org.postgresql:postgresql:42.7.15'
     implementation 'io.jsonwebtoken:jjwt:0.13.0'
     implementation 'io.hypersistence:hypersistence-tsid:2.1.4'
     implementation 'p6spy:p6spy:3.9.1'
     implementation 'org.mapstruct:mapstruct:1.6.3'
-    implementation 'com.influxdb:influxdb-client-java:7.3.0'
+    implementation 'com.influxdb:influxdb-client-java:8.0.0'
 
     compileOnly 'org.projectlombok:lombok'
 //    developmentOnly 'org.springframework.boot:spring-boot-devtools'
